@@ -1,0 +1,8 @@
+{
+  "name": "content-pipeline",
+  "description": "AIニュース → X投稿 → Note記事 → ショート動画 を一気通貫で実行するコンテンツパイプライン",
+  "version": "1.0.0",
+  "author": {
+    "name": "ryousuke"
+  }
+}
